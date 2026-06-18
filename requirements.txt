@@ -1,0 +1,11 @@
+ultralytics
+transformers
+torch
+torchvision
+fastapi
+uvicorn
+python-multipart
+pillow
+numpy
+matplotlib
+requests
